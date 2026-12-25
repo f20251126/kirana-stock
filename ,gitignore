@@ -1,0 +1,11 @@
+node_modules/
+dev/uploads/
+
+# Never commit real stock data, bills or keys
+*.xlsx
+*.xls
+*.csv
+*.pdf
+.env
+.clasp.json
+.claude/
