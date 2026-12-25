@@ -1,0 +1,13 @@
+{
+  "name": "kirana-stock",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Stock in/out app for kirana stores: Google Sheets as the database, AI bill reading, installable on phone and PC",
+  "license": "MIT",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "demo": "node dev/server.js --demo",
+    "dev": "node dev/server.js",
+    "test": "node dev/api_test.js"
+  }
+}

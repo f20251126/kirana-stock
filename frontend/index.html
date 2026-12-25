@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#14532d">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="Kirana Stock">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Kirana Stock</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon-192.png">
+  <link rel="apple-touch-icon" href="icons/icon-180.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar" id="topbar" hidden>
+    <div class="brand"><img src="icons/icon-192.png" alt=""><span id="brandName">Kirana Stock</span></div>
+    <button class="ghost small" id="userChip" type="button"></button>
+  </header>
+  <main id="view" aria-live="polite"></main>
+  <nav class="tabs" id="tabs" hidden>
+    <a href="#home" data-tab="home"><span class="ico">⌂</span>Home</a>
+    <a href="#stock" data-tab="stock"><span class="ico">▦</span>Stock</a>
+    <a href="#history" data-tab="history"><span class="ico">≣</span>Log</a>
+    <a href="#admin" data-tab="admin" id="adminTab" hidden><span class="ico">⚙</span>Admin</a>
+  </nav>
+  <div id="toast" class="toast" role="status" hidden></div>
+  <div id="modal" class="modal" hidden><div class="sheet" id="modalBody"></div></div>
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
